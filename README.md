@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Nikhil 
 
-<!--
-**Nikki-oo7/Nikki-oo7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Data Science & AI graduate focused on NLP, Information Retrieval, and production-ready ML systems.
 
-Here are some ideas to get you started:
+## 🔍 Featured Project
+### Hybrid Semantic Search Engine
+Dual-mode retrieval system combining BM25 (sparse) + SBERT + FAISS (dense search).
+- GPU-backed inference
+- Dockerized deployment
+- Timestamped video navigation
+- Secure HTML rendering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Live Demo: https://huggingface.co/spaces/NIKKI77/ks-version-1-1
+ Repository: https://github.com/Nikki-oo7/hybrid-semantic-search-engine
+
+---
+
+## Core Skills
+- Python (PyTorch, NumPy, Pandas)
+- NLP & Transformers
+- FAISS & Vector Search
+- Model Evaluation (Macro F1, Confusion Matrices)
+- Docker & Deployment
+
+---
+
+## Contact
+- LinkedIn: [Link]
+- Email: [Your Email]
