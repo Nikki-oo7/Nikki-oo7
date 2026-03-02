@@ -2,7 +2,7 @@
 
 MSc Data Science & AI graduate focused on NLP, Information Retrieval, and production-ready ML systems.
 
-## 🔍 Featured Project
+##  Featured Project
 ### Hybrid Semantic Search Engine
 Dual-mode retrieval system combining BM25 (sparse) + SBERT + FAISS (dense search).
 - GPU-backed inference
