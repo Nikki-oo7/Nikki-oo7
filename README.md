@@ -18,6 +18,7 @@ Dual-mode retrieval system combining BM25 (sparse) + SBERT + FAISS (dense search
 ## Core Skills
 - Python (PyTorch, NumPy, Pandas)
 - NLP & Transformers
+- ML 
 - FAISS & Vector Search
 - Model Evaluation (Macro F1, Confusion Matrices)
 - Docker & Deployment
